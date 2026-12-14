@@ -4,58 +4,6 @@
 
 ---
 
-# Federal Reserve, consumi e rischio di ribasso di SpaceX — 03/12/2026
-
-**Contesto macroeconomico e politica monetaria**
-
-Il mercato sta attualmente prezzando un rialzo dei tassi di interesse di 25 punti base durante la riunione della Federal Reserve dell'8–9 dicembre, con una probabilità implicita di circa il 95%, rispetto a una probabilità di appena il 5% per un rialzo di 50 punti base. Personalmente, ritengo invece che la Federal Reserve aumenterà i tassi di 50 punti base.
-
-La mia teoria si basa principalmente sulla resilienza del mercato del lavoro statunitense e sulla persistente forza della spesa dei consumatori. Le nuove richieste di sussidio di disoccupazione sono diminuite a 181.000, il livello più basso dal 1969, mentre l'economia statunitense ha creato 165.000 posti di lavoro nel mese di ottobre.
-
-I recenti dati relativi al Black Friday e al Cyber Monday rafforzano ulteriormente la mia teoria. Secondo Adobe Analytics, la spesa online dei consumatori statunitensi ha raggiunto 13,1 miliardi di dollari durante il Black Friday (+11,1% YoY) e 15,6 miliardi di dollari durante il Cyber Monday (+9,5% YoY). La spesa online complessiva durante la Cyber Week ha raggiunto 48,6 miliardi di dollari (+9,9% YoY), superando le aspettative iniziali.
-
-Un altro sviluppo particolarmente interessante riguarda il ruolo crescente degli AI agents nella spesa dei consumatori. Secondo Salesforce, gli acquisti assistiti dall'intelligenza artificiale hanno influenzato circa 77,5 miliardi di dollari di vendite online globali durante la Cyber Week, con i consumatori assistiti dall'AI che hanno speso il 27% in più rispetto agli acquirenti tradizionali.
-
-Credo che la crescente adozione degli AI agents possa stimolare ulteriormente i consumi, riducendo gli ostacoli al processo di acquisto, facilitando la ricerca dei prodotti e aumentando i tassi di conversione.
-
-Se il mercato del lavoro rimarrà resiliente e la spesa dei consumatori continuerà a superare le aspettative, le pressioni inflazionistiche potrebbero risultare più persistenti di quanto attualmente previsto. In queste circostanze, ritengo che la Federal Reserve avrebbe sufficienti motivazioni per accelerare la stretta monetaria attraverso un rialzo dei tassi di interesse di 50 punti base.
-
-**Prospettive dei mercati finanziari**
-
-Mi aspetto una correzione dei mercati azionari statunitensi da oggi fino a metà dicembre. Considerando che il mercato sta prevalentemente prezzando un rialzo di 25 punti base, una decisione di politica monetaria più aggressiva potrebbe generare una significativa revisione delle valutazioni azionarie, in particolare tra le aziende tecnologiche e growth caratterizzate da multipli elevati.
-
-**SpaceX e la potenziale fusione con Tesla**
-
-Sono particolarmente ribassista su SpaceX durante questo periodo a causa della concomitanza di tre potenziali catalizzatori:
-
-- La scadenza del principale periodo di lock-up di 180 giorni successivo all'IPO, prevista per l'8 dicembre, che renderà potenzialmente vendibili fino a circa 797,6 milioni di azioni aggiuntive.
-- La decisione della Federal Reserve sui tassi di interesse del 9 dicembre.
-- I potenziali sviluppi riguardanti la fusione tra Tesla e SpaceX.
-
-Il 3 dicembre Tesla ha confermato che le trattative con SpaceX stanno progredendo, sebbene non sia ancora stato raggiunto un accordo definitivo.
-
-Una delle mie principali preoccupazioni riguardanti la potenziale fusione è il rapporto di concambio azionario (share exchange ratio) tra SpaceX e Tesla. Credo che un rapporto di concambio eccessivamente elevato, in termini di numero di azioni Tesla offerte per ogni azione SpaceX, possa implicare una valutazione eccessiva di SpaceX rispetto ai fondamentali economici di Tesla e generare significativi rischi di diluizione per gli attuali azionisti di Tesla.
-
-Qualora gli investitori ritenessero il rapporto di concambio economicamente ingiustificato, l'annuncio potrebbe generare una reazione negativa del mercato e una revisione delle valutazioni di entrambe le aziende.
-
-In combinazione con l'aumento dell'offerta di azioni SpaceX potenzialmente vendibili e la possibilità di un contesto di politica monetaria maggiormente restrittivo, l'incertezza riguardante le condizioni della fusione potrebbe amplificare la pressione ribassista sul titolo.
-
-Il rapporto di concambio non è ancora stato ufficialmente definito e le sue potenziali implicazioni rimangono parte della mia teoria di investimento.
-
-**Commento personale**
-
-Credo che il mercato stia attualmente sottovalutando la probabilità di un rialzo dei tassi di 50 punti base e le sue potenziali conseguenze sulle aziende caratterizzate da valutazioni elevate.
-
-La combinazione di un mercato del lavoro resiliente, consumi elevati, pressioni inflazionistiche persistenti e una crescente diffusione degli acquisti assistiti dall'intelligenza artificiale potrebbe giustificare una decisione più aggressiva da parte della Federal Reserve.
-
-La mia visione di breve periodo sui mercati azionari statunitensi rimane ribassista, in particolare su SpaceX, dove i catalizzatori specifici dell'azienda potrebbero amplificare gli effetti di una correzione generalizzata del mercato.
-
-I principali rischi per la mia teoria sono rappresentati da dati occupazionali inferiori alle aspettative, una decisione meno aggressiva della Federal Reserve, una limitata pressione di vendita dopo la scadenza del lock-up oppure un accordo di fusione con un rapporto di concambio e una valutazione ritenuti ragionevoli dagli investitori.
-
-Mi aspetto che il periodo compreso tra l'8 dicembre e la metà del mese sia particolarmente importante per l'evoluzione dei mercati finanziari statunitensi.
-
----
-
 # IPO di Anthropic e rivalutazione dell'industria dell'intelligenza artificiale — 17/11/2026
 
 **Tesi di investimento**

@@ -4,58 +4,6 @@
 
 ---
 
-## Federal Reserve, Consumer Spending and SpaceX Downside Risk — 03/12/2026
-
-### Macroeconomic Context and Monetary Policy
-
-The market is currently pricing in a 25 basis point interest rate hike at the Federal Reserve meeting on December 8–9, with an implied probability of approximately 95%, compared with only 5% for a 50 basis point hike. However, I personally expect the Federal Reserve to raise interest rates by 50 basis points.
-
-My theory is primarily based on the resilience of the US labor market and the continued strength of consumer spending. Initial jobless claims have fallen to 181,000, their lowest level since 1969, while the US economy added 165,000 jobs in October.
-
-Recent Black Friday and Cyber Monday data further reinforce my thesis. According to Adobe Analytics, US online consumer spending reached $13.1 billion on Black Friday (+11.1% YoY) and $15.6 billion on Cyber Monday (+9.5% YoY). Total online spending during Cyber Week reached $48.6 billion (+9.9% YoY), exceeding initial expectations.
-
-Another particularly interesting development is the increasing role of AI agents in consumer spending. According to Salesforce, AI-assisted shopping influenced approximately $77.5 billion in global online sales during Cyber Week, with AI-assisted consumers spending 27% more than traditional shoppers.
-
-I believe the increasing adoption of AI agents could further stimulate consumption by reducing purchasing friction, improving product discovery and increasing conversion rates.
-
-If the labor market remains resilient and consumer spending continues to exceed expectations, inflationary pressures could prove more persistent than currently anticipated. Under these circumstances, I believe the Federal Reserve would have sufficient justification to accelerate monetary tightening through a 50 basis point interest rate hike.
-
-### Financial Market Outlook
-
-I expect a correction in US equity markets between now and mid-December. Since the market is predominantly pricing in a 25 basis point hike, a more aggressive monetary policy decision could trigger a significant repricing of equity valuations, particularly among highly valued technology and growth companies.
-
-### SpaceX and the Potential Tesla Merger
-
-I am particularly bearish on SpaceX over this period due to the convergence of three potential catalysts:
-
-- The expiration of the main 180-day post-IPO lock-up period on December 8, making up to approximately 797.6 million additional shares eligible for sale.
-- The Federal Reserve's interest rate decision on December 9.
-- Potential developments regarding the merger between Tesla and SpaceX.
-
-On December 3, Tesla confirmed that negotiations with SpaceX were progressing, although no definitive agreement had been reached.
-
-One of my main concerns regarding the potential merger is the share exchange ratio between SpaceX and Tesla. I believe that an excessively high exchange ratio, in terms of the number of Tesla shares offered for each SpaceX share, could imply an excessive valuation of SpaceX relative to Tesla's underlying fundamentals and create significant dilution risks for existing Tesla shareholders.
-
-If investors consider the exchange ratio economically unjustified, the announcement could trigger a negative market reaction and a reassessment of the valuations of both companies.
-
-Combined with the additional supply of SpaceX shares becoming eligible for sale and the possibility of a more restrictive monetary policy environment, uncertainty surrounding the merger terms could amplify downward pressure on the stock.
-
-The exchange ratio has not yet been officially established, and its potential implications remain part of my investment thesis.
-
-### Personal Comment
-
-I believe the market is currently underestimating the probability of a 50 basis point interest rate hike and its potential consequences for highly valued companies.
-
-The combination of resilient employment, strong consumer spending, persistent inflationary pressures and increasingly widespread AI-assisted consumption could justify a more aggressive Federal Reserve decision.
-
-My short-term outlook on US equities remains bearish, particularly on SpaceX, where company-specific catalysts could amplify the impact of a broader market correction.
-
-The main risks to my thesis are weaker-than-expected employment data, a less aggressive Federal Reserve decision, limited selling pressure following the lock-up expiration or a merger agreement with an exchange ratio and valuation considered reasonable by investors.
-
-I expect the period between December 8 and mid-December to be particularly important for the evolution of US financial markets.
-
----
-
 ## Anthropic IPO and the Revaluation of the Artificial Intelligence Industry — 17/11/2026
 
 ### Investment Thesis
