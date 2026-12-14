@@ -4,6 +4,40 @@
 
 ---
 
+## Federal Reserve and Consumer Spending — 03/12/2026
+
+### Macroeconomic Context and Monetary Policy
+
+The market is currently pricing in a 25 basis point interest rate hike at the Federal Reserve meeting on December 8–9, with an implied probability of approximately 95%, compared with only 5% for a 50 basis point hike. However, I personally expect the Federal Reserve to raise interest rates by 50 basis points.
+
+My theory is primarily based on the resilience of the US labor market and the continued strength of consumer spending. Initial jobless claims have fallen to 181,000, their lowest level since 1969, while the US economy added 165,000 jobs in October.
+
+Recent Black Friday and Cyber Monday data further reinforce my thesis. According to Adobe Analytics, US online consumer spending reached $13.1 billion on Black Friday (+11.1% YoY) and $15.6 billion on Cyber Monday (+9.5% YoY). Total online spending during Cyber Week reached $48.6 billion (+9.9% YoY), exceeding initial expectations.
+
+Another particularly interesting development is the increasing role of AI agents in consumer spending. According to Salesforce, AI-assisted shopping influenced approximately $77.5 billion in global online sales during Cyber Week, with AI-assisted consumers spending 27% more than traditional shoppers.
+
+I believe the increasing adoption of AI agents could further stimulate consumption by reducing purchasing friction, improving product discovery and increasing conversion rates.
+
+If the labor market remains resilient and consumer spending continues to exceed expectations, inflationary pressures could prove more persistent than currently anticipated. Under these circumstances, I believe the Federal Reserve would have sufficient justification to accelerate monetary tightening through a 50 basis point interest rate hike.
+
+### Financial Market Outlook
+
+I expect a correction in US equity markets between now and mid-December. Since the market is predominantly pricing in a 25 basis point hike, a more aggressive monetary policy decision could trigger a significant repricing of equity valuations, particularly among highly valued technology and growth companies.
+
+### Personal Comment
+
+I believe the market is currently underestimating the probability of a 50 basis point interest rate hike and its potential consequences for highly valued companies.
+
+The combination of resilient employment, strong consumer spending, persistent inflationary pressures and increasingly widespread AI-assisted consumption could justify a more aggressive Federal Reserve decision.
+
+My short-term outlook on US equities remains bearish.
+
+The main risks to my thesis are weaker-than-expected employment data or a less aggressive Federal Reserve decision.
+
+I expect the period between December 8 and mid-December to be particularly important for the evolution of US financial markets.
+
+---
+
 ## Anthropic IPO and the Revaluation of the Artificial Intelligence Industry — 17/11/2026
 
 ### Investment Thesis

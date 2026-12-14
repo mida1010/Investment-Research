@@ -4,6 +4,40 @@
 
 ---
 
+# Federal Reserve e consumi — 03/12/2026
+
+**Contesto macroeconomico e politica monetaria**
+
+Il mercato sta attualmente prezzando un rialzo dei tassi di interesse di 25 punti base durante la riunione della Federal Reserve dell'8–9 dicembre, con una probabilità implicita di circa il 95%, rispetto a una probabilità di appena il 5% per un rialzo di 50 punti base. Personalmente, ritengo invece che la Federal Reserve aumenterà i tassi di 50 punti base.
+
+La mia teoria si basa principalmente sulla resilienza del mercato del lavoro statunitense e sulla persistente forza della spesa dei consumatori. Le nuove richieste di sussidio di disoccupazione sono diminuite a 181.000, il livello più basso dal 1969, mentre l'economia statunitense ha creato 165.000 posti di lavoro nel mese di ottobre.
+
+I recenti dati relativi al Black Friday e al Cyber Monday rafforzano ulteriormente la mia teoria. Secondo Adobe Analytics, la spesa online dei consumatori statunitensi ha raggiunto 13,1 miliardi di dollari durante il Black Friday (+11,1% YoY) e 15,6 miliardi di dollari durante il Cyber Monday (+9,5% YoY). La spesa online complessiva durante la Cyber Week ha raggiunto 48,6 miliardi di dollari (+9,9% YoY), superando le aspettative iniziali.
+
+Un altro sviluppo particolarmente interessante riguarda il ruolo crescente degli AI agents nella spesa dei consumatori. Secondo Salesforce, gli acquisti assistiti dall'intelligenza artificiale hanno influenzato circa 77,5 miliardi di dollari di vendite online globali durante la Cyber Week, con i consumatori assistiti dall'AI che hanno speso il 27% in più rispetto agli acquirenti tradizionali.
+
+Credo che la crescente adozione degli AI agents possa stimolare ulteriormente i consumi, riducendo gli ostacoli al processo di acquisto, facilitando la ricerca dei prodotti e aumentando i tassi di conversione.
+
+Se il mercato del lavoro rimarrà resiliente e la spesa dei consumatori continuerà a superare le aspettative, le pressioni inflazionistiche potrebbero risultare più persistenti di quanto attualmente previsto. In queste circostanze, ritengo che la Federal Reserve avrebbe sufficienti motivazioni per accelerare la stretta monetaria attraverso un rialzo dei tassi di interesse di 50 punti base.
+
+**Prospettive dei mercati finanziari**
+
+Mi aspetto una correzione dei mercati azionari statunitensi da oggi fino a metà dicembre. Considerando che il mercato sta prevalentemente prezzando un rialzo di 25 punti base, una decisione di politica monetaria più aggressiva potrebbe generare una significativa revisione delle valutazioni azionarie, in particolare tra le aziende tecnologiche e growth caratterizzate da multipli elevati.
+
+**Commento personale**
+
+Credo che il mercato stia attualmente sottovalutando la probabilità di un rialzo dei tassi di 50 punti base e le sue potenziali conseguenze sulle aziende caratterizzate da valutazioni elevate.
+
+La combinazione di un mercato del lavoro resiliente, consumi elevati, pressioni inflazionistiche persistenti e una crescente diffusione degli acquisti assistiti dall'intelligenza artificiale potrebbe giustificare una decisione più aggressiva da parte della Federal Reserve.
+
+La mia visione di breve periodo sui mercati azionari statunitensi rimane ribassista.
+
+I principali rischi per la mia teoria sono rappresentati da dati occupazionali inferiori alle aspettative oppure una decisione meno aggressiva della Federal Reserve.
+
+Mi aspetto che il periodo compreso tra l'8 dicembre e la metà del mese sia particolarmente importante per l'evoluzione dei mercati finanziari statunitensi.
+
+---
+
 # IPO di Anthropic e rivalutazione dell'industria dell'intelligenza artificiale — 17/11/2026
 
 **Tesi di investimento**
